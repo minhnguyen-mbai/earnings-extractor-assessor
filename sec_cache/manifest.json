@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T00:46:36+08:00",
+  "fetched_at": "2026-12-03T00:59:46+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,115 +16,115 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 609 ms"
+      "detail": "HTTP 200, 59 KB in 250 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02&from=100",
       "ok": true,
-      "detail": "HTTP 200, 53 KB in 1361 ms"
+      "detail": "HTTP 200, 53 KB in 229 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 98 ms"
+      "detail": "HTTP 200, 148 KB in 41 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 136 ms"
+      "detail": "HTTP 200, 1 KB in 268 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 172 ms"
+      "detail": "HTTP 200, 361 KB in 288 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 78 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 132 ms"
+      "detail": "HTTP 200, 1 KB in 123 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 99 ms"
+      "detail": "HTTP 200, 657 KB in 192 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 64 ms"
+      "detail": "HTTP 200, 153 KB in 23 ms"
     },
     {
       "name": "BJ's Wholesale Club Holdings, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000083/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 72 ms"
+      "detail": "HTTP 200, 1 KB in 699 ms"
     },
     {
       "name": "BJ's Wholesale Club Holdings, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000083/bj-2026103126x8kex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 265 KB in 165 ms"
+      "detail": "HTTP 200, 265 KB in 572 ms"
     },
     {
       "name": "KLX Energy Services Holdings, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1738827/000173882726000089/index.json",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 120 ms"
+      "detail": "HTTP 200, 5 KB in 529 ms"
     },
     {
       "name": "KLX Energy Services Holdings, Inc. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1738827/000173882726000089/0001738827-26-000089-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 21 KB in 149 ms"
+      "detail": "HTTP 200, 21 KB in 1074 ms"
     },
     {
       "name": "KLX Energy Services Holdings, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1738827/000173882726000089/klxcompanypresentationq3.htm",
       "ok": true,
-      "detail": "HTTP 200, 50 KB in 169 ms"
+      "detail": "HTTP 200, 50 KB in 577 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 152 ms"
+      "detail": "HTTP 200, 3,175 KB in 46 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 118 ms"
+      "detail": "HTTP 200, 4,447 KB in 29 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 86 ms"
+      "detail": "HTTP 200, 2,745 KB in 37 ms"
     },
     {
       "name": "BJ's Wholesale Club Holdings, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001531152.json",
       "ok": true,
-      "detail": "HTTP 200, 1,985 KB in 153 ms"
+      "detail": "HTTP 200, 1,985 KB in 283 ms"
     },
     {
       "name": "KLX Energy Services Holdings, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001738827.json",
       "ok": true,
-      "detail": "HTTP 200, 1,211 KB in 225 ms"
+      "detail": "HTTP 200, 1,211 KB in 131 ms"
     }
   ],
   "files": [
