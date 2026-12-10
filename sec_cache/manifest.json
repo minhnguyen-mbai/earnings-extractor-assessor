@@ -1,132 +1,138 @@
 {
-  "fetched_at": "2026-12-09T14:04:42+08:00",
+  "fetched_at": "2026-12-10T17:31:16+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-25",
-    "end": "2026-12-09",
+    "start": "2026-11-26",
+    "end": "2026-12-10",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 18,
-  "answered": 18,
+  "requests": 19,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 113 ms"
+      "detail": "HTTP 200, 59 KB in 605 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-25&enddt=2026-12-09&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10&from=100",
       "ok": true,
-      "detail": "HTTP 200, 28 KB in 108 ms"
+      "detail": "HTTP 200, 35 KB in 526 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 55 ms"
+      "detail": "HTTP 200, 148 KB in 68 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 91 ms"
+      "detail": "HTTP 200, 1 KB in 128 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 76 ms"
+      "detail": "HTTP 200, 361 KB in 117 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 106 ms"
+      "detail": "HTTP 200, 156 KB in 53 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 47 ms"
+      "detail": "HTTP 200, 1 KB in 54 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 239 ms"
+      "detail": "HTTP 200, 657 KB in 75 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 58 ms"
+      "detail": "HTTP 200, 153 KB in 45 ms"
     },
     {
-      "name": "Powerlaw Corp. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026124958/index.json",
+      "name": "BUILD-A-BEAR WORKSHOP INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 129 ms"
+      "detail": "HTTP 200, 1 KB in 120 ms"
     },
     {
-      "name": "Powerlaw Corp. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026124958/ea031383401_ex99-1.htm",
+      "name": "BUILD-A-BEAR WORKSHOP INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/0001437749-26-038742-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 14 KB in 177 ms"
+      "detail": "HTTP 200, 10 KB in 104 ms"
     },
     {
-      "name": "Gloo Holdings, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/2069785/000119312526491016/index.json",
+      "name": "BUILD-A-BEAR WORKSHOP INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1113809/000143774926038742/ex_1053397.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 55 ms"
+      "detail": "HTTP 200, 419 KB in 128 ms"
     },
     {
-      "name": "Gloo Holdings, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/2069785/000119312526491016/gloo-ex99_1.htm",
+      "name": "COPART INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/index.json",
       "ok": true,
-      "detail": "HTTP 200, 765 KB in 70 ms"
+      "detail": "HTTP 200, 1 KB in 111 ms"
+    },
+    {
+      "name": "COPART INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cprt-ex99_1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 575 KB in 125 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 102 ms"
+      "detail": "HTTP 200, 3,175 KB in 125 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 156 ms"
+      "detail": "HTTP 200, 4,447 KB in 148 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 81 ms"
+      "detail": "HTTP 200, 2,745 KB in 102 ms"
     },
     {
-      "name": "Powerlaw Corp. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002052053.json",
+      "name": "BUILD-A-BEAR WORKSHOP INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001113809.json",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 178 ms"
+      "detail": "HTTP 200, 2,593 KB in 329 ms"
     },
     {
-      "name": "Gloo Holdings, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002069785.json",
+      "name": "COPART INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000900075.json",
       "ok": true,
-      "detail": "HTTP 200, 367 KB in 139 ms"
+      "detail": "HTTP 200, 3,468 KB in 278 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000900075.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001113809.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0002052053.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0002069785.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -134,11 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1113809_000143774926038742_0001437749-26-038742-index.htm",
+    "www.sec.gov_Archives_edgar_data_1113809_000143774926038742_ex_1053397.htm",
+    "www.sec.gov_Archives_edgar_data_1113809_000143774926038742_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_2052053_000121390026124958_ea031383401_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_2052053_000121390026124958_index.json",
-    "www.sec.gov_Archives_edgar_data_2069785_000119312526491016_gloo-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_2069785_000119312526491016_index.json"
+    "www.sec.gov_Archives_edgar_data_900075_000119312526482831_cprt-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_900075_000119312526482831_index.json"
   ]
 }
