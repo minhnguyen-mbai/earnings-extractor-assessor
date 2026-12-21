@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-20T07:58:43+08:00",
+  "fetched_at": "2026-12-21T08:22:21+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-05",
-    "end": "2026-12-19",
+    "start": "2026-12-06",
+    "end": "2026-12-20",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,119 +14,119 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-20",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 644 ms"
+      "detail": "HTTP 200, 59 KB in 167 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-20&from=100",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 878 ms"
+      "detail": "HTTP 200, 42 KB in 91 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 158 ms"
+      "detail": "HTTP 200, 148 KB in 109 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 124 ms"
+      "detail": "HTTP 200, 1 KB in 221 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 78 ms"
+      "detail": "HTTP 200, 361 KB in 106 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 127 ms"
+      "detail": "HTTP 200, 156 KB in 66 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 55 ms"
+      "detail": "HTTP 200, 2 KB in 109 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 403 ms"
+      "detail": "HTTP 200, 657 KB in 92 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 121 ms"
+      "detail": "HTTP 200, 153 KB in 79 ms"
     },
     {
-      "name": "G III APPAREL GROUP LTD /DE/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/index.json",
+      "name": "Broadcom Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 165 ms"
+      "detail": "HTTP 200, 1 KB in 71 ms"
     },
     {
-      "name": "G III APPAREL GROUP LTD /DE/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/821002/000110465926135408/giii-ex99d1.htm",
+      "name": "Broadcom Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
       "ok": true,
-      "detail": "HTTP 200, 524 KB in 215 ms"
+      "detail": "HTTP 200, 542 KB in 123 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/index.json",
+      "name": "AMREP CORP. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 182 ms"
+      "detail": "HTTP 200, 1 KB in 71 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm",
+      "name": "AMREP CORP. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 123 KB in 157 ms"
+      "detail": "HTTP 200, 15 KB in 96 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 256 ms"
+      "detail": "HTTP 200, 3,175 KB in 99 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 267 ms"
+      "detail": "HTTP 200, 4,447 KB in 96 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 193 ms"
+      "detail": "HTTP 200, 2,745 KB in 88 ms"
     },
     {
-      "name": "G III APPAREL GROUP LTD /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000821002.json",
+      "name": "Broadcom Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
       "ok": true,
-      "detail": "HTTP 200, 2,882 KB in 403 ms"
+      "detail": "HTTP 200, 2,379 KB in 146 ms"
     },
     {
-      "name": "SIFCO INDUSTRIES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000090168.json",
+      "name": "AMREP CORP. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006207.json",
       "ok": true,
-      "detail": "HTTP 200, 3,113 KB in 311 ms"
+      "detail": "HTTP 200, 2,021 KB in 171 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000090168.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000821002.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000006207.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001730168.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -136,9 +136,9 @@
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_821002_000110465926135408_giii-ex99d1.htm",
-    "www.sec.gov_Archives_edgar_data_821002_000110465926135408_index.json",
-    "www.sec.gov_Archives_edgar_data_90168_000162828026078034_ex991sif009302026pressrele.htm",
-    "www.sec.gov_Archives_edgar_data_90168_000162828026078034_index.json"
+    "www.sec.gov_Archives_edgar_data_1730168_000173016826000089_avgo-11012026x8kxex99.htm",
+    "www.sec.gov_Archives_edgar_data_1730168_000173016826000089_index.json",
+    "www.sec.gov_Archives_edgar_data_6207_000110465926136577_index.json",
+    "www.sec.gov_Archives_edgar_data_6207_000110465926136577_tm2631664d1_ex99-1.htm"
   ]
 }
