@@ -1,125 +1,131 @@
 {
-  "fetched_at": "2026-12-30T10:09:46+08:00",
+  "fetched_at": "2026-12-31T09:41:11+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-15",
-    "end": "2026-12-29",
+    "start": "2026-12-16",
+    "end": "2026-12-30",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 17,
-  "answered": 17,
+  "requests": 18,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-15&enddt=2026-12-29",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-30",
       "ok": true,
-      "detail": "HTTP 200, 56 KB in 903 ms"
+      "detail": "HTTP 200, 51 KB in 125 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 61 ms"
+      "detail": "HTTP 200, 149 KB in 99 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 86 ms"
+      "detail": "HTTP 200, 1 KB in 28 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 145 ms"
+      "detail": "HTTP 200, 361 KB in 34 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 43 ms"
+      "detail": "HTTP 200, 156 KB in 64 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 44 ms"
+      "detail": "HTTP 200, 2 KB in 28 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 99 ms"
+      "detail": "HTTP 200, 657 KB in 55 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 66 ms"
+      "detail": "HTTP 200, 153 KB in 54 ms"
     },
     {
-      "name": "SideChannel, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/index.json",
+      "name": "ENNIS, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 233 ms"
+      "detail": "HTTP 200, 1 KB in 56 ms"
     },
     {
-      "name": "SideChannel, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
+      "name": "ENNIS, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 62 KB in 40 ms"
+      "detail": "HTTP 200, 386 KB in 136 ms"
     },
     {
-      "name": "Citius Pharmaceuticals, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/index.json",
+      "name": "Accenture plc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 42 ms"
+      "detail": "HTTP 200, 2 KB in 27 ms"
     },
     {
-      "name": "Citius Pharmaceuticals, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/ea031640501ex99-1.htm",
+      "name": "Accenture plc filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 106 KB in 57 ms"
+      "detail": "HTTP 200, 11 KB in 79 ms"
+    },
+    {
+      "name": "Accenture plc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+      "ok": true,
+      "detail": "HTTP 200, 366 KB in 108 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 89 ms"
+      "detail": "HTTP 200, 3,175 KB in 78 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 59 ms"
+      "detail": "HTTP 200, 4,447 KB in 105 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 56 ms"
+      "detail": "HTTP 200, 2,745 KB in 109 ms"
     },
     {
-      "name": "SideChannel, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022505.json",
+      "name": "ENNIS, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000033002.json",
       "ok": true,
-      "detail": "HTTP 200, 1,624 KB in 415 ms"
+      "detail": "HTTP 200, 3,207 KB in 1808 ms"
     },
     {
-      "name": "Citius Pharmaceuticals, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
+      "name": "Accenture plc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001467373.json",
       "ok": true,
-      "detail": "HTTP 200, 1,617 KB in 133 ms"
+      "detail": "HTTP 200, 4,444 KB in 105 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000033002.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001022505.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001506251.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001467373.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -127,11 +133,12 @@
     "efts.sec.gov_search-index_from0.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1022505_000149315226056957_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1022505_000149315226056957_index.json",
-    "www.sec.gov_Archives_edgar_data_1506251_000121390026132618_ea031640501ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1506251_000121390026132618_index.json",
+    "www.sec.gov_Archives_edgar_data_1467373_000146737326000056_0001467373-26-000056-index.htm",
+    "www.sec.gov_Archives_edgar_data_1467373_000146737326000056_index.json",
+    "www.sec.gov_Archives_edgar_data_1467373_000146737326000056_q1fy27earnings8-kexhibit.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_33002_000119312526504523_ebf-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_33002_000119312526504523_index.json"
   ]
 }
